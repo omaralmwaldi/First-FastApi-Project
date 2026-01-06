@@ -1,0 +1,23 @@
+#create Virtual Enveroment
+python3 -m venv myenv
+
+# enter to Virtual Enveroment:
+source myenv/bin/activate // Virtual Environment name is myenv
+
+#install FastApi and uvicorn server:
+pip install fastapi uvicorn
+
+# run server in FastApi:
+
+uvicorn main:app --reload
+
+# pip install psycopg2-binary
+
+
+#Download sqlalchemy and Postegre Driver
+
+pip install sqlalchemy psycopg
+
+# to connect database:
+
+postgresql://USER:PASSWORD@HOST:PORT/DB_NAME // you must put USER, PASSWORD, PORT, DB_NAME
